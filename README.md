@@ -4,8 +4,8 @@ This repository contains exported DBC (Database Client) files and their JSON con
 
 ## Version
 
-- **Game Version**: Classic 1.12.1 (Build 5875)
-- **Server**: Turtle WoW
+- **Game Version**: turtle wow 1.18.0
+- **Server**: turtle wow
 
 > [!NOTE]
 > Additional MPQ files will be added as needed in the future.
